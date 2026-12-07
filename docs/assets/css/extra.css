@@ -22,3 +22,65 @@
 .recipe-meta { display: flex; flex-wrap: wrap; gap: .5rem; margin: .5rem 0 1rem; }
 .recipe-meta span { font-size: .72rem; padding: .15rem .55rem; border-radius: 999px; background: rgba(124,77,255,0.14); border: 1px solid rgba(124,77,255,0.3); }
 .verified { font-size: .72rem; opacity: .75; }
+
+/* ---------- Dojo ---------- */
+.ninja-toasts{position:fixed;right:1rem;bottom:1rem;z-index:9999;display:flex;flex-direction:column;gap:.4rem}
+.ninja-toast{background:#4a148c;color:#fff;padding:.5rem .9rem;border-radius:.4rem;box-shadow:0 2px 8px rgba(0,0,0,.3);font-size:.8rem;animation:ninja-in .25s ease;transition:opacity .4s,transform .4s}
+.ninja-toast.badge{background:#ff8f00}.ninja-toast.belt{background:#1b5e20}
+.ninja-toast.out{opacity:0;transform:translateY(.5rem)}
+@keyframes ninja-in{from{opacity:0;transform:translateY(.5rem)}to{opacity:1;transform:none}}
+.ninja-nav-xp{color:var(--md-primary-bg-color);background:rgba(255,255,255,.18);border-radius:1rem;padding:.15rem .6rem;font-size:.65rem;font-weight:700;margin:0 .4rem;align-self:center;white-space:nowrap}
+.dojo-controls{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin:1rem 0}
+.dojo-controls label{display:flex;gap:.4rem;align-items:center;font-size:.75rem}
+.dojo-controls select,.dojo-form input,.dojo-form select{padding:.3rem .5rem;border:1px solid var(--md-default-fg-color--lighter);border-radius:.25rem;background:var(--md-default-bg-color);color:var(--md-default-fg-color)}
+.dojo-form{display:grid;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));gap:.8rem;align-items:end;margin:1rem 0}
+.dojo-form label{display:flex;flex-direction:column;gap:.25rem;font-size:.75rem}
+.dojo-card{border:1px solid var(--md-default-fg-color--lightest);border-radius:.5rem;padding:1.2rem;margin:1rem 0;background:var(--md-code-bg-color)}
+.dojo-meta{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem;font-size:.7rem;color:var(--md-default-fg-color--light);margin-bottom:.5rem}
+.dojo-q{font-size:1rem;font-weight:600;margin:.4rem 0 .8rem}
+.dojo-hint{font-size:.7rem;color:var(--md-default-fg-color--light);font-style:italic}
+.dojo-options{display:grid;gap:.5rem}
+.dojo-opt{text-align:left;padding:.6rem .9rem;border:1px solid var(--md-default-fg-color--lighter);border-radius:.4rem;background:var(--md-default-bg-color);color:var(--md-default-fg-color);cursor:pointer;font-size:.8rem}
+.dojo-opt:hover:not(:disabled){border-color:#7e57c2;background:rgba(126,87,194,.08)}
+.dojo-opt.right{border-color:#2e7d32;background:rgba(46,125,50,.15)}
+.dojo-opt.wrong{border-color:#c62828;background:rgba(198,40,40,.15)}
+.dojo-pass{color:#2e7d32;font-weight:600}.dojo-fail{color:#c62828;font-weight:600}
+.dojo-explain{margin-top:.8rem}
+.dq-timer{font-weight:700;color:#c62828}
+.dojo-result{border-left:4px solid #7e57c2;padding:.8rem 1rem;margin:1rem 0;background:var(--md-code-bg-color)}
+.dojo-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(7rem,1fr));gap:.6rem;margin:1rem 0}
+.dojo-stats div{text-align:center;border:1px solid var(--md-default-fg-color--lightest);border-radius:.4rem;padding:.6rem .3rem}
+.dojo-stats b{display:block;font-size:1.3rem}.dojo-stats span{font-size:.65rem;color:var(--md-default-fg-color--light)}
+.dojo-answer{background:rgba(46,125,50,.1);border-left:3px solid #2e7d32;padding:.6rem .8rem;border-radius:.3rem}
+.dojo-grades{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.6rem}
+.dojo-grades button{flex:1;padding:.5rem;border-radius:.4rem;border:0;color:#fff;cursor:pointer;font-weight:600}
+.dojo-grades button[data-g="0"]{background:#c62828}.dojo-grades button[data-g="1"]{background:#ef6c00}.dojo-grades button[data-g="2"]{background:#2e7d32}.dojo-grades button[data-g="3"]{background:#1565c0}
+.dojo-checks{display:grid;gap:.4rem;margin:.8rem 0}
+.dojo-checks label{display:flex;gap:.5rem;align-items:flex-start;padding:.5rem;border:1px solid var(--md-default-fg-color--lightest);border-radius:.4rem;cursor:pointer;font-size:.8rem}
+.dojo-review{list-style:none;padding:0}
+.dojo-review li{padding:.5rem .7rem;margin:.3rem 0;border-radius:.3rem;border-left:4px solid var(--md-default-fg-color--lighter)}
+.dojo-review li.right{border-color:#2e7d32;background:rgba(46,125,50,.1)}
+.dojo-review li.missed{border-color:#ef6c00;background:rgba(239,108,0,.1)}
+.dojo-review li.wrong{border-color:#c62828;background:rgba(198,40,40,.1)}
+.dojo-score{font-size:.7rem;background:#7e57c2;color:#fff;border-radius:1rem;padding:.1rem .5rem;vertical-align:middle}
+.dojo-boss.beaten{border-color:#2e7d32}
+.dojo-belt{border-radius:.6rem;padding:1.2rem;color:#fff;margin:1rem 0;background:#616161}
+.dojo-belt-name{font-size:1.4rem;font-weight:800}.dojo-belt-xp{opacity:.9;font-size:.8rem}
+.dojo-belt .ninja-progress .bar{background:rgba(255,255,255,.3)}.dojo-belt .ninja-progress .fill{background:#fff}
+.belt-white{background:#757575}.belt-yellow{background:#f9a825}.belt-orange{background:#ef6c00}.belt-green{background:#2e7d32}.belt-blue{background:#1565c0}.belt-purple{background:#6a1b9a}.belt-brown{background:#5d4037}.belt-black{background:#212121}
+.dojo-belts{display:flex;flex-wrap:wrap;gap:.4rem}
+.belt-chip{padding:.2rem .6rem;border-radius:1rem;font-size:.7rem;color:#fff;opacity:.35}.belt-chip.earned{opacity:1}
+.dojo-badges{display:grid;grid-template-columns:repeat(auto-fill,minmax(8rem,1fr));gap:.6rem}
+.dojo-badge{text-align:center;border:1px solid var(--md-default-fg-color--lightest);border-radius:.5rem;padding:.6rem .3rem;font-size:.7rem;opacity:.5}
+.dojo-badge.earned{opacity:1;border-color:#ff8f00;background:rgba(255,143,0,.08)}
+.dojo-badge-icon{font-size:1.6rem}
+.dojo-quests{list-style:none;padding:0}.dojo-quests li{padding:.3rem 0}.dojo-quests li.done{opacity:.6;text-decoration:line-through}
+.dj-days details{border:1px solid var(--md-default-fg-color--lightest);border-radius:.4rem;margin:.4rem 0;padding:.3rem .8rem}
+.dj-days details.today{border-color:#7e57c2;box-shadow:0 0 0 2px rgba(126,87,194,.25)}
+.dj-days details.done summary{opacity:.6}
+.dj-days summary{cursor:pointer;font-weight:600;font-size:.8rem}
+.dj-days ul{list-style:none;padding:0;margin:.4rem 0}
+.dj-days li{padding:.25rem 0;font-size:.8rem}
+.dj-days li.kind-recall{color:#6a1b9a}.dj-days li.kind-lab{color:#ef6c00}.dj-days li.kind-review{color:#1565c0}
+.dj-min{font-size:.65rem;color:var(--md-default-fg-color--light);margin-left:.4rem}
+.dojo-data{margin-top:1.5rem;font-size:.75rem}

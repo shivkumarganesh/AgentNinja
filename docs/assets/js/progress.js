@@ -26,6 +26,11 @@
         saved[i] = b.checked;
         localStorage.setItem(key(), JSON.stringify(saved));
         render();
+        if (window.Ninja) {
+          var all = true; boxes.forEach(function (x) { if (!x.checked) all = false; });
+          Ninja.markCheckpoint(location.pathname, all);
+          if (b.checked) { Ninja.touch(); Ninja.save(); }
+        }
       });
     });
     render();

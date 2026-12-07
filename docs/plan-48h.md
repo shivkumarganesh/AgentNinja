@@ -2,6 +2,9 @@
 
 Six blocks of eight hours. Each block has **reading** (about 3 hours), a **lab** (about 4 hours, free tools only), and a **checkpoint** (about 1 hour). If you only have evenings, do one block per evening over six days.
 
+!!! tip "Not got 48 hours in a row?"
+    The [Routine builder](dojo/routine.md) regenerates this plan for the minutes you actually have per day, with a short active-recall block at the end of every day and a review day each week. The [Dojo](dojo/index.md) tracks checkpoints, labs and XP.
+
 !!! note "Prerequisites"
     Comfortable in Python or TypeScript, have called at least one LLM API, know what a vector is. You do not need to have built an agent before.
 

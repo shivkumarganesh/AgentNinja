@@ -60,7 +60,10 @@ A dated 2026 timeline of launches and conferences (re:Invent, DevDay, I/O, Build
 </div>
 </div>
 
-## Three ways to use this site
+## Four ways to use this site
+
+=== "The Dojo (interactive)"
+    Open the [Dojo](dojo/index.md). Build a [routine](dojo/routine.md) from the minutes you have per day, then earn XP and belts through [quizzes](dojo/quiz.md), timed [boss battles](dojo/boss.md), a spaced-repetition [recall deck](dojo/recall.md) and realistic [design reviews](dojo/challenges.md). Progress is saved in your browser.
 
 === "The 48-hour sprint"
     Follow the [48-Hour Plan](plan-48h.md). It is six blocks of eight hours, each with reading, a hands-on lab using free tools, and a checkpoint. Do it over two long days or six evenings.

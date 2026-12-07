@@ -52,7 +52,10 @@ theme:
 extra_css:
   - assets/css/extra.css
 extra_javascript:
+  - assets/js/ninja-core.js
+  - assets/js/questions.js
   - assets/js/progress.js
+  - assets/js/dojo.js
   - https://unpkg.com/mermaid@11/dist/mermaid.min.js
 
 markdown_extensions:
@@ -142,6 +145,13 @@ nav:
       - industry/index.md
       - 22. 2026 timeline & conferences: industry/22-timeline-2026.md
       - 23. Trends and what to bet on: industry/23-trends.md
+  - Dojo:
+      - dojo/index.md
+      - Quiz arena: dojo/quiz.md
+      - Boss battles: dojo/boss.md
+      - Recall deck: dojo/recall.md
+      - Design reviews: dojo/challenges.md
+      - Routine builder: dojo/routine.md
   - Appendix:
       - appendix/index.md
       - Free courses & tutorials: appendix/free-courses.md
