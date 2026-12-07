@@ -4,7 +4,7 @@ on:
     branches: [main]
   workflow_dispatch:
 permissions:
-  contents: read
+  contents: write
   pages: write
   id-token: write
 concurrency:
@@ -15,6 +15,15 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      # Pages must use "GitHub Actions" as its source. If it is set to "Deploy from a branch",
+      # GitHub also runs a Jekyll build of main that overwrites this site. Try to switch it.
+      - name: Switch Pages source to GitHub Actions
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api repos/${{ github.repository }}/pages --jq '.build_type' || true
+          gh api -X PUT repos/${{ github.repository }}/pages -f build_type=workflow && echo "Pages source set to GitHub Actions"
       - uses: actions/configure-pages@v5
         with:
           enablement: true
@@ -26,6 +35,17 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site
+      # Fallback: the same built site on a gh-pages branch, for "Deploy from a branch: gh-pages".
+      - name: Publish built site to gh-pages branch
+        run: |
+          touch site/.nojekyll
+          cd site
+          git init -q -b gh-pages
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Deploy ${GITHUB_SHA}"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" gh-pages
   deploy:
     needs: build
     runs-on: ubuntu-latest
