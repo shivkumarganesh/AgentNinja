@@ -1,0 +1,152 @@
+site_name: Agentic Systems Ninja
+site_description: A 48-hour field guide to agent harnesses, agent architecture, RAG, the agentic ecosystem, system design recipes, and industrial-grade evals. Current as of December 2026.
+site_author: Agentic Systems Ninja contributors
+site_url: https://shivkumarganesh.github.io/agentninja/
+repo_url: https://github.com/shivkumarganesh/agentninja
+repo_name: shivkumarganesh/agentninja
+edit_uri: edit/main/docs/
+copyright: Content CC BY 4.0. Code MIT. Verify dates and prices against primary sources before acting on them.
+
+theme:
+  name: material
+  language: en
+  features:
+    - navigation.tabs
+    - navigation.tabs.sticky
+    - navigation.sections
+    - navigation.indexes
+    - navigation.top
+    - navigation.footer
+    - navigation.instant
+    - navigation.tracking
+    - search.suggest
+    - search.highlight
+    - search.share
+    - toc.follow
+    - content.code.copy
+    - content.code.annotate
+    - content.tabs.link
+    - content.action.edit
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: deep purple
+      accent: amber
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: deep purple
+      accent: amber
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+  font:
+    text: Inter
+    code: JetBrains Mono
+  icon:
+    repo: fontawesome/brands/github
+    logo: material/robot-industrial
+
+extra_css:
+  - assets/css/extra.css
+extra_javascript:
+  - assets/js/progress.js
+  - https://unpkg.com/mermaid@11/dist/mermaid.min.js
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - def_list
+  - footnotes
+  - tables
+  - toc:
+      permalink: true
+      toc_depth: 3
+  - pymdownx.details
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+      clickable_checkbox: true
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - pymdownx.keys
+  - pymdownx.mark
+  - pymdownx.tilde
+
+plugins:
+  - search
+
+nav:
+  - Home: index.md
+  - 48-Hour Plan: plan-48h.md
+  - Foundations:
+      - foundations/index.md
+      - 1. What an agent actually is: foundations/01-what-is-an-agent.md
+      - 2. Frontier models in Dec 2026: foundations/02-frontier-models.md
+      - 3. Context engineering: foundations/03-context-engineering.md
+  - Harness & Agent Core:
+      - harness/index.md
+      - 4. Anatomy of a harness: harness/04-anatomy-of-a-harness.md
+      - 5. Tools, MCP and Skills: harness/05-tools-mcp-skills.md
+      - 6. Multi-agent architectures: harness/06-multi-agent.md
+      - 7. Agent memory: harness/07-memory.md
+      - 8. Long-running & durable agents: harness/08-long-running-durable.md
+  - RAG:
+      - rag/index.md
+      - 9. RAG fundamentals: rag/09-rag-fundamentals.md
+      - 10. Advanced and agentic RAG: rag/10-advanced-rag.md
+  - Ecosystem:
+      - ecosystem/index.md
+      - 11. Frameworks & SDKs: ecosystem/11-frameworks.md
+      - 12. Cloud agent platforms: ecosystem/12-cloud-platforms.md
+      - 13. Protocols (MCP, A2A, identity): ecosystem/13-protocols.md
+      - 14. Coding agents & agentic products: ecosystem/14-coding-agents.md
+  - System Design:
+      - system-design/index.md
+      - 15. Reference architecture: system-design/15-reference-architecture.md
+      - 16. Security & containment: system-design/16-security.md
+      - 17. Observability & operations: system-design/17-observability-ops.md
+  - Recipes:
+      - recipes/index.md
+      - R1. Coding agent: recipes/r01-coding-agent.md
+      - R2. Customer support agent: recipes/r02-support-agent.md
+      - R3. Deep research agent: recipes/r03-research-agent.md
+      - R4. Data analyst (text-to-SQL) agent: recipes/r04-data-analyst-agent.md
+      - R5. Document processing pipeline: recipes/r05-document-pipeline.md
+      - R6. Browser / computer-use agent: recipes/r06-computer-use-agent.md
+      - R7. Autonomous long-running builder: recipes/r07-long-running-builder.md
+      - R8. Enterprise knowledge assistant: recipes/r08-enterprise-knowledge-assistant.md
+      - R9. Workflow automation with approvals: recipes/r09-workflow-automation.md
+      - R10. Eval harness as a product: recipes/r10-eval-harness.md
+  - Evals:
+      - evals/index.md
+      - 18. Eval fundamentals: evals/18-eval-fundamentals.md
+      - 19. Industrial eval stack: evals/19-industrial-eval-stack.md
+      - 20. Benchmarks and how to read them: evals/20-benchmarks.md
+      - 21. Safety evals & red teaming: evals/21-safety-red-team.md
+  - Industry Pulse:
+      - industry/index.md
+      - 22. 2026 timeline & conferences: industry/22-timeline-2026.md
+      - 23. Trends and what to bet on: industry/23-trends.md
+  - Appendix:
+      - appendix/index.md
+      - Free courses & tutorials: appendix/free-courses.md
+      - Primary-source reading list: appendix/reading-list.md
+      - Glossary: appendix/glossary.md
+      - Cheat sheets & decision trees: appendix/cheat-sheets.md
+      - Final exam (self-check): appendix/final-exam.md
+      - Sources, dates & confidence: appendix/sources.md

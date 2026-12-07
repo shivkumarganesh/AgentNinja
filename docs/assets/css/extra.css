@@ -1,0 +1,24 @@
+:root {
+  --ninja-accent: #7c4dff;
+}
+.md-typeset h1 { font-weight: 800; letter-spacing: -0.02em; }
+.md-typeset h2 { font-weight: 700; margin-top: 2.2em; }
+.md-typeset .admonition, .md-typeset details { border-radius: 10px; }
+.md-typeset table:not([class]) { font-size: 0.78rem; }
+.md-typeset table:not([class]) th { background: rgba(124,77,255,0.12); }
+.ninja-hero {
+  padding: 1.6rem 1.8rem; border-radius: 14px;
+  background: linear-gradient(135deg, rgba(124,77,255,0.16), rgba(255,193,7,0.12));
+  border: 1px solid rgba(124,77,255,0.25); margin-bottom: 1.5rem;
+}
+.ninja-hero h1 { margin: 0 0 .4rem 0; }
+.ninja-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: .9rem; margin: 1rem 0 1.5rem; }
+.ninja-card { border: 1px solid rgba(128,128,128,0.25); border-radius: 12px; padding: .9rem 1rem; background: rgba(128,128,128,0.05); }
+.ninja-card h3 { margin: 0 0 .3rem 0; font-size: 1rem; }
+.ninja-card p { margin: 0; font-size: .82rem; }
+.ninja-progress { position: sticky; top: 3.2rem; z-index: 2; margin: 0 0 1rem 0; font-size: .75rem; }
+.ninja-progress .bar { height: 7px; border-radius: 6px; background: rgba(128,128,128,0.2); overflow: hidden; }
+.ninja-progress .fill { height: 100%; background: var(--ninja-accent); transition: width .3s; }
+.recipe-meta { display: flex; flex-wrap: wrap; gap: .5rem; margin: .5rem 0 1rem; }
+.recipe-meta span { font-size: .72rem; padding: .15rem .55rem; border-radius: 999px; background: rgba(124,77,255,0.14); border: 1px solid rgba(124,77,255,0.3); }
+.verified { font-size: .72rem; opacity: .75; }
