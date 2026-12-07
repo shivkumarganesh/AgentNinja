@@ -25,6 +25,15 @@ mkdocs serve          # http://127.0.0.1:8000
 3. The included workflow `.github/workflows/deploy-pages.yml` builds and deploys on every push to `main`.
 4. Update `site_url` and `repo_url` in `mkdocs.yml` to your repository.
 
+### If the site shows the README, a 404, or old content
+
+Pages is probably set to **Deploy from a branch: main**. GitHub then runs its own Jekyll build of the raw repository (the "pages build and deployment" job) and it can replace the MkDocs site. Fix it with either option:
+
+- **Recommended:** Settings → Pages → Source: **GitHub Actions**.
+- **Alternative:** Settings → Pages → Source: **Deploy from a branch**, branch **gh-pages**, folder **/ (root)**. The workflow pushes the built site there on every run.
+
+The workflow also tries to switch the source to GitHub Actions automatically, but GitHub may not allow the workflow token to change that setting.
+
 ## Contribute
 
 Content is Markdown under `docs/`. Fix a fact, add a recipe, or update a date; note the change in `docs/appendix/sources.md`. Content is CC BY 4.0; code is MIT.
